@@ -1,0 +1,97 @@
+================================================================================
+RAPPORT D'ANALYSE DE DONNÉES
+================================================================================
+
+Date de génération: 2026-01-18 08:10:28
+Source des données: DataFrame fourni
+Dimensions: 1000 lignes × 7 colonnes
+
+1. RÉSUMÉ DES DONNÉES
+----------------------------------------
+Colonnes: Age, Salaire, Expérience, Genre, Ville, Satisfaction, Département
+
+2. TYPES DE DONNÉES
+----------------------------------------
+Age: float64
+Salaire: float64
+Expérience: float64
+Genre: object
+Ville: object
+Satisfaction: int64
+Département: object
+
+3. VALEURS MANQUANTES
+----------------------------------------
+Aucune valeur manquante
+
+4. STATISTIQUES DESCRIPTIVES
+----------------------------------------
+                Age       Salaire   Expérience  Genre Ville  Satisfaction Département
+count   1000.000000   1000.000000  1000.000000   1000  1000    1000.00000        1000
+unique          NaN           NaN          NaN      3     5           NaN           5
+top             NaN           NaN          NaN  Homme  Lyon           NaN          IT
+freq            NaN           NaN          NaN    496   228           NaN         222
+mean      35.430968  51195.318980    10.067304    NaN   NaN       5.56700         NaN
+std        9.249914  14246.917791     4.826838    NaN   NaN       2.91788         NaN
+min       18.000000  20000.000000     0.000000    NaN   NaN       1.00000         NaN
+25%       29.199811  41620.087319     6.760002    NaN   NaN       3.00000         NaN
+50%       35.292505  50946.156985     9.998746    NaN   NaN       6.00000         NaN
+75%       41.286663  60225.812080    13.304577    NaN   NaN       8.00000         NaN
+max       70.000000  97896.613518    29.631189    NaN   NaN      10.00000         NaN
+
+5. ANALYSE DES VARIABLES NUMÉRIQUES
+----------------------------------------
+
+Age:
+  Min: 18.00
+  Max: 70.00
+  Moyenne: 35.43
+  Médiane: 35.29
+  Écart-type: 9.25
+
+Salaire:
+  Min: 20000.00
+  Max: 97896.61
+  Moyenne: 51195.32
+  Médiane: 50946.16
+  Écart-type: 14246.92
+
+Expérience:
+  Min: 0.00
+  Max: 29.63
+  Moyenne: 10.07
+  Médiane: 10.00
+  Écart-type: 4.83
+
+Satisfaction:
+  Min: 1.00
+  Max: 10.00
+  Moyenne: 5.57
+  Médiane: 6.00
+  Écart-type: 2.92
+
+
+6. ANALYSE DES VARIABLES CATÉGORIELLES
+----------------------------------------
+
+Genre:
+  Nombre de valeurs uniques: 3
+  'Homme': 496 (49.6%)
+  'Femme': 467 (46.7%)
+  'Autre': 37 (3.7%)
+
+Ville:
+  Nombre de valeurs uniques: 5
+  'Lyon': 228 (22.8%)
+  'Bordeaux': 207 (20.7%)
+  'Toulouse': 205 (20.5%)
+  'Paris': 185 (18.5%)
+  'Marseille': 175 (17.5%)
+
+Département:
+  Nombre de valeurs uniques: 5
+  'IT': 222 (22.2%)
+  'RH': 209 (20.9%)
+  'Ventes': 198 (19.8%)
+  'Finance': 190 (19.0%)
+  'Marketing': 181 (18.1%)
